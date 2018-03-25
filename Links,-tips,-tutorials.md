@@ -5,15 +5,16 @@
 ### Aquí encuentras algunos links, consejos y tutoriales acerca de los temas privacidad y seguridad. Tienes la liberad de añadir otras referencias que creas importante. 
 --------------------------
 
-* **[Português](#português)** 
-* **[Outras Línguas - Otros idiomas - Other languages](#other-languages)**
+* **[Guias em Português](#português)** 
+* **[Guides - Guías](#guides-guías)**
+* **[Ferramentas - Tools - Herramientas](#ferramentas-tools-herramientas)**
 * **[Para Configurar - To Config](#para-configurar-to-config)**  
-* **Para buscar alternativas - To search for alternatives**  
-* **Para multiplicar - To multiply**  
-* **Vídeos e materiais de apoio - Videos and support material - Vídeos y materiales de apoyo**  
+* **[Para buscar alternativas - To search for alternatives](#alternativas-alternatives)**  
+* **[Para multiplicar - To multiply](**para-multiplicar-to-multiply)
+* **[Vídeos e materiais de apoio - Videos and support material - Vídeos y materiales de apoyo](#materias-apoio-support-material-materiales-apoyo)**  
 
 
-### **[Português](#português)**
+### **(#português)**
 
 - Guia prática de estratégias e táticas para segurança digital feminista: http://feminismo.org.br/guia/guia-pratica-seguranca-cfemea.pdf  
 
@@ -29,6 +30,8 @@
 
 - Protestos: http://protestos.org/
 
+- Actantes: https://actantes.org.br/category/tutoriais/ 
+
 - Fluxo
 https://autodefesa.fluxo.info
 https://autodefesa.fluxo.info/_static/autodefesa-digital.pdf
@@ -36,13 +39,13 @@ https://autodefesa.fluxo.info/_static/dh.pdf
 
 - Safer Nudes: https://www.codingrights.org/safernudes/
 
-### **(#other-languages)**
+### **(#guides-guías)**
 
 - Yo y Mi sombra - toma control sobre tus datos (Español): https://myshadow.org/es 
 
 - Autodefesa Ciberfeminista (Español): https://archive.org/d…/kit-de-autodefensa-ciberfeminista-uno
 
-- 'GUÍA BÁSICA DE AUTODEFENSA DIGITAL PARA CELULARES' (Español): https://archive.org/details/guiaautodefensatelefonos
+- Guía Básica de Autodefesa Digital para Celulares (Español): https://archive.org/details/guiaautodefensatelefonos
 
 - Security in a box (English): https://securityinabox.org/en/
 
@@ -95,6 +98,26 @@ https://www.accessnow.org/cms/assets/uploads/2017/02/A-first-look-at-digital-sec
 
 - A las calles sin medo (Español): http://sinmiedo.com.co/seguridad.html
 
+- The Beginner’s Guide To Online Privacy (English): https://medium.freecodecamp.org/the-beginners-guide-to-online-privacy-7149b33c4a3e 
+
+- La guía más completa para que no te hackeen (Español): https://www.vice.com/es/article/yw5qmw/como-evitar-hackeo-seguridad-ciberseguridad
+
+- Stay Safe Online (English): https://staysafeonline.org/
+
+- Security Planner (English): https://securityplanner.org/#/ 
+
+- Obscure Me (English): http://www.privacytoolbox.gppi.net/obscure-me/
+
+### **(#ferramentas-tools-herramientas)**
+
+- That One Privacy Site (English): https://thatoneprivacysite.net/
+
+- Web Browser Security (English): https://browserleaks.com/ 
+
+- AmIUnique? (English): https://amiunique.org/
+
+- Privacy Haus (English): https://privacy.haus/apps/
+
 ### **(#para-configurar-to-config)**
 - Email self defense (Português): https://emailselfdefense.fsf.org/pt-br/
   Email self defense (English):https://emailselfdefense.fsf.org/en/
@@ -106,14 +129,14 @@ https://www.accessnow.org/cms/assets/uploads/2017/02/A-first-look-at-digital-sec
 - Upgrading WhatsApp Security (English): https://medium.com/@mshelton/upgrading-whatsapp-security-386c8ce496d3 
 
 
-### **Para buscar alternativas - To search for alternatives**
+### **(#alternativas-alternatives)**
 
 - Prism Break (multiple languages - varios idiomas): https://prism-break.org/
 
 - Privacy Tools :  https://privacytoolsio.github.io/privacytools.io/
 
 
-### **Para multiplicar - To multiply**
+### **(para-multiplicar-to-multiply)**
 
 - SaferJourno - Digital Security Resources for Media Trainers (English): https://www.internews.org/sites/default/files/resources/SaferJournoGuide_2014-03-21.pdf#DigitalSecTrainersGuide.indd%3A.20214%3A385 
 
@@ -123,8 +146,10 @@ https://www.accessnow.org/cms/assets/uploads/2017/02/A-first-look-at-digital-sec
 
 - How to Lead a Digital Security Workshop: https://motherboard.vice.com/en_us/article/4xby8g/how-to-give-a-digital-security-training 
 
+- Cibermujeres (Español): https://cyber-women.com/es/
 
-### **Vídeos e materiais de apoio - Videos and support material - Vídeos y materiales de apoyo**
+
+### **(#materias-apoio-support-material-materiales-apoyo)**
 
 - Privacy International multiple languages - varios idiomas):: https://www.youtube.com/channel/UCwyKZWhsD2YFg8huOaO3IOg
 
@@ -135,6 +160,8 @@ https://www.accessnow.org/cms/assets/uploads/2017/02/A-first-look-at-digital-sec
 - Do not track (English): https://donottrack-doc.com
 
 - Spy Merchants - inside de secret world of the surveillance industry (Al Jazeera Doc)(English): https://www.youtube.com/watch?v=_HA-cEMKCDs
+
+
 
 
 
