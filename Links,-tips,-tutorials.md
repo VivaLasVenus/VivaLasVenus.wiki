@@ -1,8 +1,8 @@
-### Aqui você encontrará alguns links, dicas e tutoriais sobre segurança e privacidade. Sinta-se livre para adicionar outros que julgar interessante
+#### Aqui você encontrará alguns links, dicas e tutoriais sobre segurança e privacidade. Sinta-se livre para adicionar outros que julgar interessante
 --------------------------
-### Here you will find some links, tips and tutorials about privacy and security. Feel free to add others you think interesting 
+#### Here you will find some links, tips and tutorials about privacy and security. Feel free to add others you think interesting 
 --------------------------
-### Aquí encuentras algunos links, consejos y tutoriales acerca de los temas privacidad y seguridad. Tienes la liberad de añadir otras referencias que creas importante. 
+#### Aquí encuentras algunos links, consejos y tutoriales acerca de los temas privacidad y seguridad. Tienes la liberad de añadir otras referencias que creas importante. 
 --------------------------
 
 * **[Guias em Português](#português)** 
@@ -10,9 +10,9 @@
 * **[Ferramentas - Tools - Herramientas](#ferramentas-tools-herramientas)**
 * **[Para Configurar - To Config](#para-configurar-to-config)**  
 * **[Para buscar alternativas - To search for alternatives](#alternativas-alternatives)**  
-* **[Para multiplicar - To multiply](**para-multiplicar-to-multiply)
+* **[Para multiplicar - To multiply](para-multiplicar-to-multiply)**
 * **[Vídeos e materiais de apoio - Videos and support material - Vídeos y materiales de apoyo](#materias-apoio-support-material-materiales-apoyo)**  
-
+--------------------------
 
 ### **(#português)**
 
@@ -108,6 +108,9 @@ https://www.accessnow.org/cms/assets/uploads/2017/02/A-first-look-at-digital-sec
 
 - Obscure Me (English): http://www.privacytoolbox.gppi.net/obscure-me/
 
+- Holistic Security (English): https://holistic-security.tacticaltech.org/
+
+
 ### **(#ferramentas-tools-herramientas)**
 
 - That One Privacy Site (English): https://thatoneprivacysite.net/
@@ -133,7 +136,8 @@ https://www.accessnow.org/cms/assets/uploads/2017/02/A-first-look-at-digital-sec
 
 - Prism Break (multiple languages - varios idiomas): https://prism-break.org/
 
-- Privacy Tools :  https://privacytoolsio.github.io/privacytools.io/
+- Privacy Tools:  https://privacytoolsio.github.io/privacytools.io/
+- De-google-fy Internet: https://degooglisons-internet.org/
 
 
 ### **(para-multiplicar-to-multiply)**
@@ -161,6 +165,11 @@ https://www.accessnow.org/cms/assets/uploads/2017/02/A-first-look-at-digital-sec
 
 - Spy Merchants - inside de secret world of the surveillance industry (Al Jazeera Doc)(English): https://www.youtube.com/watch?v=_HA-cEMKCDs
 
+-  I Know Where Your Cat Lives (English): https://iknowwhereyourcatlives.com/about/ 
+
+- Privacy International (English): https://privacyinternational.org/topics
+
+- Responsible data (English): https://responsibledata.io/
 
 
 
