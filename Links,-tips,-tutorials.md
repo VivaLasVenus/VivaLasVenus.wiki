@@ -1,0 +1,140 @@
+### Aqui você encontrará alguns links, dicas e tutoriais sobre segurança e privacidade. Sinta-se livre para adicionar outros que julgar interessante
+--------------------------
+### Here you will find some links, tips and tutorials about privacy and security. Feel free to add others you think interesting 
+--------------------------
+### Aquí encuentras algunos links, consejos y tutoriales acerca de los temas privacidad y seguridad. Tienes la liberad de añadir otras referencias que creas importante. 
+--------------------------
+
+* **[Português](#português)** 
+* **[Outras Línguas - Otros idiomas - Other languages](#other-languages)**
+* **[Para Configurar - To Config](#para-configurar-to-config)**  
+* **Para buscar alternativas - To search for alternatives**  
+* **Para multiplicar - To multiply**  
+* **Vídeos e materiais de apoio - Videos and support material - Vídeos y materiales de apoyo**  
+
+
+### **[Português](#português)**
+
+- Guia prática de estratégias e táticas para segurança digital feminista: http://feminismo.org.br/guia/guia-pratica-seguranca-cfemea.pdf  
+
+- Celulares & comunicações: nossa batalha no campo virtual. Enfrentando a violência contra nós, mulheres, no espaço virtual:  http://feminismo.org.br/wp-content/uploads/2017/11/MINICARTILHA-CELULARES-FINAL.pdf 
+
+- Segurança na internet: nossa batalha no campo virtual. Enfrentando a violência contra nós, mulheres, no espaço virtual: http://feminismo.org.br/wp-content/uploads/2017/11/MINICARTILHA-VCM-FINAL.pdf 
+
+- Guia de arquivamento de vídeos para ativistas:  https://portugues.witness.org/tutoriais
+
+- Guia prático de combate a vigilância na internet: http://www.temboinalinha.org/
+
+- Eu e Minha Sombra - assuma o controle de seus dados: https://myshadow.org/pt 
+
+- Protestos: http://protestos.org/
+
+- Fluxo
+https://autodefesa.fluxo.info
+https://autodefesa.fluxo.info/_static/autodefesa-digital.pdf
+https://autodefesa.fluxo.info/_static/dh.pdf
+
+- Safer Nudes: https://www.codingrights.org/safernudes/
+
+### **(#other-languages)**
+
+- Yo y Mi sombra - toma control sobre tus datos (Español): https://myshadow.org/es 
+
+- Autodefesa Ciberfeminista (Español): https://archive.org/d…/kit-de-autodefensa-ciberfeminista-uno
+
+- 'GUÍA BÁSICA DE AUTODEFENSA DIGITAL PARA CELULARES' (Español): https://archive.org/details/guiaautodefensatelefonos
+
+- Security in a box (English): https://securityinabox.org/en/
+
+- Guía de Seguridad Digital para Feministas Autogestivas (Español): https://es.hackblossom.org/cybersecurity/    
+
+- Todas las mujeres deberían leer esta guía de seguridad digital feminista: https://elpais.com/elpais/2017/05/01/tentaciones/1493672485_252723.html?i
+
+- Surveillance Self-defense EFF (English): https://ssd.eff.org/
+
+- Workbook on Security (English): Practical Steps for Human Rights Defenders at Risk: https://www.frontlinedefenders.org/en/resource-publication/workbook-security-practical-steps-human-rights-defenders-risk 
+
+- Protection Handbook for Human Rights Defenders (English): https://www.frontlinedefenders.org/en/resource-publication/protection-handbook-human-rights-defenders
+
+- Data detox (English): https://datadetox.myshadow.org/
+
+- Me and my shadow - take control of your data (English - available in other languages): https://myshadow.org/
+
+- DIY Cybersecurity for Domestic Violence (English): https://hackblossom.org/domestic-violence/
+
+- Gendering surveillance (English): https://genderingsurveillance.internetdemocracy.in/
+
+- Feminist principles (English): http://feministinternet.net/en
+  https://feministinternet.org/sites/default/files/Feminist_principles_of_the_internetv2-0.pdf
+
+- Holistic security manual (English): https://holistic-security.tacticaltech.org/
+
+- Be safe - take back the teck (English): https://www.takebackthetech.net/be-safe
+
+- Gender and Tech Resources (English): https://gendersec.tacticaltech.org/wiki/index.php/Main_Page
+
+- Zen and the art of making tech work for you (English): https://gendersec.tacticaltech.org/wiki/index.php/Complete_manual
+
+- Speak Up & Stay Safe (English): https://onlinesafety.feministfrequency.com/en/
+
+- A Guide to Protecting Yourself From Online Harassment (English): https://onlinesafety.feministfrequency.com/en/
+
+- Protection Manual For LGBTI Defenders (English): https://www.protectioninternational.org/wp-content/uploads/2012/04/LGBTI_PMD_2nd_Ed_English.pdf
+
+- Information Security for Journalists (English): www.tcij.org/sites/default/files/u11/InfoSec%20for%20Journalists%20V1.3.pdf
+
+- Surveillance Self-Defense Checklist (English): https://medium.com/theintercept/surveillance-self-defense-for-journalists-ce627e332db6
+
+- Getting Started with Digital Security (English): https://blog.witness.org/…/getting-started-digital-security/
+
+- First Look at Digital Security (English):
+https://www.accessnow.org/first-look-at-digital-security/
+https://www.accessnow.org/cms/assets/uploads/2017/02/A-first-look-at-digital-security_DigiCopy.pdf
+
+- Hollaback Online Harassment Resources (English): https://www.ihollaback.org/resources/
+
+- A las calles sin medo (Español): http://sinmiedo.com.co/seguridad.html
+
+### **(#para-configurar-to-config)**
+- Email self defense (Português): https://emailselfdefense.fsf.org/pt-br/
+  Email self defense (English):https://emailselfdefense.fsf.org/en/
+  Email self defense (Español):https://emailselfdefense.fsf.org/es/
+ (available in other languages)
+
+- How to Run a Rogue Government Twitter Account With an Anonymous Email Address and a Burner Phone (English): https://theintercept.com/2017/02/20/how-to-run-a-rogue-government-twitter-account-with-an-anonymous-email-address-and-a-burner-phone/
+
+- Upgrading WhatsApp Security (English): https://medium.com/@mshelton/upgrading-whatsapp-security-386c8ce496d3 
+
+
+### **Para buscar alternativas - To search for alternatives**
+
+- Prism Break (multiple languages - varios idiomas): https://prism-break.org/
+
+- Privacy Tools :  https://privacytoolsio.github.io/privacytools.io/
+
+
+### **Para multiplicar - To multiply**
+
+- SaferJourno - Digital Security Resources for Media Trainers (English): https://www.internews.org/sites/default/files/resources/SaferJournoGuide_2014-03-21.pdf#DigitalSecTrainersGuide.indd%3A.20214%3A385 
+
+- LevelUp (English): https://www.level-up.cc/
+
+- Me and My Shadow training curriculum (English): https://myshadow.org/train
+
+- How to Lead a Digital Security Workshop: https://motherboard.vice.com/en_us/article/4xby8g/how-to-give-a-digital-security-training 
+
+
+### **Vídeos e materiais de apoio - Videos and support material - Vídeos y materiales de apoyo**
+
+- Privacy International multiple languages - varios idiomas):: https://www.youtube.com/channel/UCwyKZWhsD2YFg8huOaO3IOg
+
+- Infiltrado Xingu Vivo (Português): https://www.youtube.com/watch?v=mVgiYmmaOps
+
+- FREENET (Português): https://www.youtube.com/watch?v=TSomRix04fQ 
+
+- Do not track (English): https://donottrack-doc.com
+
+- Spy Merchants - inside de secret world of the surveillance industry (Al Jazeera Doc)(English): https://www.youtube.com/watch?v=_HA-cEMKCDs
+
+
+
