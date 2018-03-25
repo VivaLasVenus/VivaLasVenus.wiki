@@ -120,6 +120,23 @@ https://www.accessnow.org/cms/assets/uploads/2017/02/A-first-look-at-digital-sec
 - AmIUnique? (English): https://amiunique.org/
 
 - Privacy Haus (English): https://privacy.haus/apps/
+- HTTPS Everywhere:  https://www.eff.org/https-everywhere 
+- Privacy Badger:  https://www.eff.org/privacybadger 
+- Ublock Origin:  https://github.com/gorhill/uBlock   
+- NoScript:  https://noscript.net/ 
+- LightBeam:  https://www.mozilla.org/lightbeam/ 
+- Panopticlick:  https://panopticlick.eff.org/
+- Firefox Focus:   https://www.mozilla.org/firefox/mobile/#focus 
+- DuckDuckGo:  https://duckduckgo.com/ 
+- ProtonMail:  https://protonmail.com/ 
+- RiseUP:  https://riseup.net/ 
+- TorProject:  https://www.torproject.org/ 
+- VPN:  https://riseup.net/vpn     
+        https://protonvpn.com/  
+- KeePassX:  https://www.keepassx.org/ 
+- FreeOTP: https://freeotp.github.io/ 
+- Signal:  https://signal.org
+- Have I been pwned?; - https://haveibeenpwned.com/ 
 
 ### **(#para-configurar-to-config)**
 - Email self defense (Português): https://emailselfdefense.fsf.org/pt-br/
