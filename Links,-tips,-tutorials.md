@@ -5,16 +5,16 @@
 #### Aquí encuentras algunos links, consejos y tutoriales acerca de los temas privacidad y seguridad. Tienes la liberad de añadir otras referencias que creas importante. 
 --------------------------
 
-* **[Guias em Português](#português)** 
+* **[Guias em Português](#guias-em-português)** 
 * **[Guides - Guías](#guides-guías)**
 * **[Ferramentas - Tools - Herramientas](#ferramentas-tools-herramientas)**
 * **[Para Configurar - To Config](#para-configurar-to-config)**  
 * **[Para buscar alternativas - To search for alternatives](#alternativas-alternatives)**  
 * **[Para multiplicar - To multiply](para-multiplicar-to-multiply)**
-* **[Vídeos e materiais de apoio - Videos and support material - Vídeos y materiales de apoyo](#materias-apoio-support-material-materiales-apoyo)**  
+* **[Vídeos e materiais de apoio - Videos and support material - Vídeos y materiales de apoyo](#vídeos-e-materias-de-apoio-videos-and-support-material-vídeos-y-materiales-de-apoyo)**  
 --------------------------
 
-### **(#português)**
+### **[Guias em Português](#guias-em-português)** 
 
 - Guia prática de estratégias e táticas para segurança digital feminista: http://feminismo.org.br/guia/guia-pratica-seguranca-cfemea.pdf  
 
@@ -41,7 +41,7 @@ https://autodefesa.fluxo.info/_static/dh.pdf
 
 - Safer Nudes: https://www.codingrights.org/safernudes/
 
-### **(#guides-guías)**
+### **[Guides - Guías](#guides-guías)**
 
 - Yo y Mi sombra - toma control sobre tus datos (Español): https://myshadow.org/es 
 
@@ -113,7 +113,7 @@ https://www.accessnow.org/cms/assets/uploads/2017/02/A-first-look-at-digital-sec
 - Holistic Security (English): https://holistic-security.tacticaltech.org/
 
 
-### **(#ferramentas-tools-herramientas)**
+### **[Ferramentas - Tools - Herramientas](#ferramentas-tools-herramientas)**
 
 - That One Privacy Site (English): https://thatoneprivacysite.net/
 
@@ -141,7 +141,7 @@ https://www.accessnow.org/cms/assets/uploads/2017/02/A-first-look-at-digital-sec
 - Have I been pwned?; - https://haveibeenpwned.com/ 
 - Framalibre - Diretório Livre (Français): https://framalibre.org/ 
 
-### **(#para-configurar-to-config)**
+### **[Para Configurar - To Config](#para-configurar-to-config)**  
 - Email self defense (Português): https://emailselfdefense.fsf.org/pt-br/
   Email self defense (English):https://emailselfdefense.fsf.org/en/
   Email self defense (Español):https://emailselfdefense.fsf.org/es/
@@ -160,7 +160,7 @@ https://www.accessnow.org/cms/assets/uploads/2017/02/A-first-look-at-digital-sec
 - De-google-fy Internet: https://degooglisons-internet.org/
 
 
-### **(para-multiplicar-to-multiply)**
+**[Para multiplicar - To multiply](para-multiplicar-to-multiply)**
 
 - SaferJourno - Digital Security Resources for Media Trainers (English): https://www.internews.org/sites/default/files/resources/SaferJournoGuide_2014-03-21.pdf#DigitalSecTrainersGuide.indd%3A.20214%3A385 
 
@@ -173,7 +173,7 @@ https://www.accessnow.org/cms/assets/uploads/2017/02/A-first-look-at-digital-sec
 - Cibermujeres (Español): https://cyber-women.com/es/
 
 
-### **(#materias-apoio-support-material-materiales-apoyo)**
+### **[Vídeos e materiais de apoio - Videos and support material - Vídeos y materiales de apoyo](#vídeos-e-materias-de-apoio-videos-and-support-material-vídeos-y-materiales-de-apoyo)**  
 
 - Privacy International multiple languages - varios idiomas):: https://www.youtube.com/channel/UCwyKZWhsD2YFg8huOaO3IOg
 
