@@ -137,6 +137,7 @@ https://www.accessnow.org/cms/assets/uploads/2017/02/A-first-look-at-digital-sec
 - FreeOTP: https://freeotp.github.io/ 
 - Signal:  https://signal.org
 - Have I been pwned?; - https://haveibeenpwned.com/ 
+- Framalibre - Diretório Livre (Français): https://framalibre.org/ 
 
 ### **(#para-configurar-to-config)**
 - Email self defense (Português): https://emailselfdefense.fsf.org/pt-br/
