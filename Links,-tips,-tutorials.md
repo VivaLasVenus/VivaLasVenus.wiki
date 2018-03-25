@@ -28,6 +28,8 @@
 
 - Eu e Minha Sombra - assuma o controle de seus dados: https://myshadow.org/pt 
 
+- Vedetas: https://vedetas.org/materiais/
+
 - Protestos: http://protestos.org/
 
 - Actantes: https://actantes.org.br/category/tutoriais/ 
