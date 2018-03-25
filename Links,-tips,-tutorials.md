@@ -9,9 +9,9 @@
 * **[Guides - Guías](#guides-guías)**
 * **[Ferramentas - Tools - Herramientas](#ferramentas-tools-herramientas)**
 * **[Para Configurar - To Config](#para-configurar-to-config)**  
-* **[Para buscar alternativas - To search for alternatives](#alternativas-alternatives)**  
+* **[Para buscar alternativas - To search for alternatives](#para-buscar-alternativas-to-search-for-alternatives)**  
 * **[Para multiplicar - To multiply](para-multiplicar-to-multiply)**
-* **[Vídeos e materiais de apoio - Videos and support material - Vídeos y materiales de apoyo](#vídeos-e-materias-de-apoio-videos-and-support-material-vídeos-y-materiales-de-apoyo)**  
+* **[Vídeos e materiais de apoio - Videos and support material - Vídeos y materiales de apoyo](#vídeos-e-materiais-de-apoio-videos-and-support-material-vídeos-y-materiales-de-apoyo)**  
 --------------------------
 
 ### **[Guias em Português](#guias-em-português)** 
@@ -152,7 +152,7 @@ https://www.accessnow.org/cms/assets/uploads/2017/02/A-first-look-at-digital-sec
 - Upgrading WhatsApp Security (English): https://medium.com/@mshelton/upgrading-whatsapp-security-386c8ce496d3 
 
 
-### **(#alternativas-alternatives)**
+### **[Para buscar alternativas - To search for alternatives](#para-buscar-alternativas-to-search-for-alternatives)**  
 
 - Prism Break (multiple languages - varios idiomas): https://prism-break.org/
 
@@ -160,7 +160,7 @@ https://www.accessnow.org/cms/assets/uploads/2017/02/A-first-look-at-digital-sec
 - De-google-fy Internet: https://degooglisons-internet.org/
 
 
-**[Para multiplicar - To multiply](para-multiplicar-to-multiply)**
+### **[Para multiplicar - To multiply](para-multiplicar-to-multiply)**
 
 - SaferJourno - Digital Security Resources for Media Trainers (English): https://www.internews.org/sites/default/files/resources/SaferJournoGuide_2014-03-21.pdf#DigitalSecTrainersGuide.indd%3A.20214%3A385 
 
@@ -173,7 +173,7 @@ https://www.accessnow.org/cms/assets/uploads/2017/02/A-first-look-at-digital-sec
 - Cibermujeres (Español): https://cyber-women.com/es/
 
 
-### **[Vídeos e materiais de apoio - Videos and support material - Vídeos y materiales de apoyo](#vídeos-e-materias-de-apoio-videos-and-support-material-vídeos-y-materiales-de-apoyo)**  
+### **[Vídeos e materiais de apoio - Videos and support material - Vídeos y materiales de apoyo](#vídeos-e-materiais-de-apoio-videos-and-support-material-vídeos-y-materiales-de-apoyo)** 
 
 - Privacy International multiple languages - varios idiomas):: https://www.youtube.com/channel/UCwyKZWhsD2YFg8huOaO3IOg
 
