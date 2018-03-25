@@ -1,1 +1,0 @@
-![Mozilla Open Leaders](https://pbs.twimg.com/media/DTIymPtWkAA3ukD.jpg)
