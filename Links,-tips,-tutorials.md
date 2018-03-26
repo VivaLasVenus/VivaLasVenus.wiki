@@ -90,6 +90,8 @@ https://autodefesa.fluxo.info/_static/dh.pdf
 
 - Surveillance Self-Defense Checklist (English): https://medium.com/theintercept/surveillance-self-defense-for-journalists-ce627e332db6
 
+- Genios de Internet – una guía para mejorar tu seguridad en la red (Español, English): http://internetactiva.net/recursos/genios-de-internet-una-guia-para-mejorar-tu-seguridad-en-la-red/
+
 - Getting Started with Digital Security (English): https://blog.witness.org/…/getting-started-digital-security/
 
 - First Look at Digital Security (English):
