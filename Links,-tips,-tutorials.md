@@ -213,10 +213,8 @@ https://www.accessnow.org/cms/assets/uploads/2017/02/A-first-look-at-digital-sec
 
 - Social TIC (Español):  https://socialtic.org/
 
--
+-  Coding Rights (Português, English):  https://www.codingrights.org/pt/principal/   https://www.codingrights.org/
 
-
--  Coding Rights (Português, English):  https://www.codingrights.org/
-
+-  Derechos Digitales ¿Quién necesita anonimato?: https://www.derechosdigitales.org/anonimato/#quien
 
 
