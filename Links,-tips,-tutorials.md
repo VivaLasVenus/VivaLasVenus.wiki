@@ -193,6 +193,30 @@ https://www.accessnow.org/cms/assets/uploads/2017/02/A-first-look-at-digital-sec
 
 - Responsible data (English): https://responsibledata.io/
 
+- Derechos Digitales (Español): https://www.derechosdigitales.org/
+
+- Ifex (Español, English, Français)  : https://ifex.org/alc/es/
+
+- Fundación Karisma (Español): https://karisma.org.co/ 
+
+- Internet Activa (Español): http://internetactiva.net/
+
+-  Tedic (Español): https://www.tedic.org/
+
+- Oficina Antivigilância (Português) (Español): https://antivigilancia.org/pt/inicial-pt/  https://antivigilancia.org/es/inicial-es/
+
+- Coalizão Direitos na Rede (Português):  https://direitosnarede.org.br/
+
+- Access Now (English): https://www.accessnow.org/
+
+-  Eletronic Frontier Foundation:  https://www.eff.org/
+
+- Social TIC (Español):  https://socialtic.org/
+
+-
+
+
+-  Coding Rights (Português, English):  https://www.codingrights.org/
 
 
 
