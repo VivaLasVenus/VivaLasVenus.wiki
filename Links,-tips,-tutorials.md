@@ -41,6 +41,8 @@ https://autodefesa.fluxo.info/_static/dh.pdf
 
 - Safer Nudes: https://www.codingrights.org/safernudes/
 
+- Linha de Ajuda em Segurança Digital da Access Now (Español y otras lenguas, English and other languages): https://www.accessnow.org/linha-de-ajuda-em-seguranca-digital/?ignorelocale
+
 ### **[Guides - Guías](#guides-guías)**
 
 - Yo y Mi sombra - toma control sobre tus datos (Español): https://myshadow.org/es 
