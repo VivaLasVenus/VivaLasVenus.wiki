@@ -128,16 +128,16 @@ https://www.accessnow.org/cms/assets/uploads/2017/02/A-first-look-at-digital-sec
 - Privacy Haus (English): https://privacy.haus/apps/
 - HTTPS Everywhere:  https://www.eff.org/https-everywhere 
 - Privacy Badger:  https://www.eff.org/privacybadger 
-- Ublock Origin:  https://github.com/gorhill/uBlock   
+- Ublock Origin:  https://github.com/gorhill/uBlock   
 - NoScript:  https://noscript.net/ 
 - LightBeam:  https://www.mozilla.org/lightbeam/ 
 - Panopticlick:  https://panopticlick.eff.org/
 - Firefox Focus:   https://www.mozilla.org/firefox/mobile/#focus 
-- DuckDuckGo:  https://duckduckgo.com/ 
+- DuckDuckGo:  https://duckduckgo.com/ 
 - ProtonMail:  https://protonmail.com/ 
-- RiseUP:  https://riseup.net/ 
-- TorProject:  https://www.torproject.org/ 
-- VPN:  https://riseup.net/vpn     
+- RiseUP:  https://riseup.net/ 
+- TorProject:  https://www.torproject.org/ 
+- VPN:  https://riseup.net/vpn     
         https://protonvpn.com/  
 - KeePassX:  https://www.keepassx.org/ 
 - FreeOTP: https://freeotp.github.io/ 
