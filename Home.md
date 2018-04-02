@@ -1,3 +1,5 @@
+![vivalasvenus5 1](https://user-images.githubusercontent.com/19938761/38179147-06ecf81c-35f6-11e8-8a45-5a9f9f4414f2.png)
+
 # Bem-vinda(o) a wiki do Viva Las Venus! 
 
 Antes de tudo, muito obrigada por seu interesse no Viva Las Venus.  
