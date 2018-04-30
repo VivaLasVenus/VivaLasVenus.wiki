@@ -1,4 +1,4 @@
-![vivalasvenus5 1](https://user-images.githubusercontent.com/19938761/38179147-06ecf81c-35f6-11e8-8a45-5a9f9f4414f2.png)
+![vlv gif-source 1](https://user-images.githubusercontent.com/19938761/39453078-f9f688c8-4caa-11e8-8c6f-2748661beae0.gif)
 
 # Bem-vinda(o) a wiki do Viva Las Venus! 
 
